@@ -36,7 +36,7 @@ export const HIRE_SERVICES: HireService[] = [
     icon: "globe",
     title: "Websites and web apps",
     description:
-      "Fast, SEO-ready sites built with React, Next.js and Tailwind CSS. MagicMond Global went from idea to production in 3 days and PerfectCareer in 5.",
+      "Fast, SEO-ready sites built with React, Next.js and Tailwind CSS. MagicMond Global went from idea to production in 3 days, PerfectCareer in 5, and the Reidius Infra website moved from Framer to production-ready Next.js in one week.",
     projectSlug: "magicmond-global",
   },
   {
@@ -118,7 +118,7 @@ export const HIRE_FAQ: FaqItem[] = [
   {
     question: "How long does a project take?",
     answer:
-      "It depends on scope. For reference, the MagicMond Global website went from idea to production in 3 days, PerfectCareer took 5 days and PerfectTiming 7 days. A full mobile app takes longer and is estimated after scoping.",
+      "It depends on scope. For reference, the MagicMond Global website went from idea to production in 3 days, PerfectCareer took 5 days, PerfectTiming 7 days and the Reidius Infra website one week. A full mobile app takes longer and is estimated after scoping.",
     link: { label: "See the projects", href: "/projects" },
   },
   {

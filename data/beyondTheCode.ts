@@ -1,9 +1,6 @@
 import type { Achievement } from "@/types";
 
-/**
- * Placeholder content — swap `image` for a real photo path (e.g. "/assets/images/team/offsite-2025.jpg")
- * and edit the copy below once you have the actual events/photos to feature here.
- */
+/** Cards for the "Beyond the Code" section on the home page — bootcamps, team moments and ways to connect. */
 export const beyondTheCode: Achievement[] = [
   {
     id: "flutter-bootcamp",

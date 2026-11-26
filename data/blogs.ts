@@ -2,6 +2,117 @@ import type { Blog } from "@/types";
 
 export const blogs: Blog[] = [
   {
+    title: "Reidius Infra: Moving a Framer Website to a Production-Ready Next.js Site, Plus an Admin Panel",
+    slug: "reidius-infra-framer-to-nextjs-case-study",
+    seoTitle: "Reidius Infra Framer to Next.js Case Study",
+    seoDescription: "How the Reidius Infra website moved from Framer to fast, production-ready Next.js, plus its admin panel, built in a week by interns and a senior designer.",
+    excerpt:
+      "A case study of the Reidius Infra website: migrated from Framer to a fast, SEO-ready Next.js build, with an admin panel for the content behind it, delivered in one week by an intern team and a senior designer.",
+    category: "Case Study",
+    date: "2026-11-26",
+    tags: ["Case Study", "Next.js", "Framer Migration", "SEO"],
+    coverImage: "/assets/images/projects/reidiusInfra/introPage.webp",
+    keyTakeaways: [
+      "The Reidius Infra website moved from **Framer** to a production-ready **Next.js** site: prerendered pages, search-friendly URLs and a fast first load.",
+      "Built in **one week**, managed by Yuvaraj Dekhane with senior designer **Kunal Naskar** and interns **Dipti Mahajan** and **Tejal Mhatre**.",
+      "Stack: **Next.js, React and Tailwind CSS**, with SEO built into the pages from the start.",
+      "A matching **admin panel** covers the content areas of the site, so the team can keep projects, articles, testimonials and enquiries up to date.",
+    ],
+    relatedProjectSlugs: ["reidius-infra"],
+    content: [
+      {
+        type: "paragraph",
+        text: "Reidius Infra is an architecture-based construction company working since 2017 and operating mainly in Jaipur. Its website has a clear job: help a homeowner understand how a home gets built, see finished work and book a call, often from another city. The earlier version of the site lived on Framer. This case study covers the move to a production-ready Next.js website, and the admin panel built alongside it.",
+      },
+      {
+        type: "image",
+        src: "/assets/images/projects/reidiusInfra/introPage.webp",
+        alt: "Reidius Infra website shown on desktop and across six phone screens",
+        caption: "The new Reidius Infra website: home, homeowners map, site cameras, projects and the Learn hub.",
+      },
+      { type: "heading", level: 2, text: "Why move from Framer to Next.js" },
+      {
+        type: "paragraph",
+        text: "Framer is a strong tool for designing and publishing a site quickly. A construction brand that wants to grow through search, publish regularly and manage its own projects benefits from a codebase it fully controls. Moving to Next.js gave the site prerendered pages that load fast and can be read by search engines, a clean URL for every project and article, and the freedom to add features such as the homeowners map and an English and Hindi version without fighting a page builder.",
+      },
+      {
+        type: "list",
+        items: [
+          "Prerendered pages, so the first paint is fast and every page is crawlable",
+          "Per-page titles and descriptions, clean URLs and a clear heading structure for SEO",
+          "A reusable Tailwind CSS design system, responsive from phone to desktop",
+          "English and Hindi versions with a language switcher",
+          "Room to grow: new sections, project pages and articles are added in code, not rebuilt on a canvas",
+        ],
+      },
+      { type: "heading", level: 2, text: "What the website covers" },
+      {
+        type: "list",
+        items: [
+          "Home: a free-consultation hero, a project-progress card and a map showing that 32 of the latest 50 homeowners hired the company while living outside Jaipur",
+          "\"No hidden margins. No hidden compromises\": a side-by-side comparison with a typical contractor across materials, labour, bills, extra work, timeline and responsibility",
+          "A 10-stage home journey from open land to handover",
+          "Live site cameras, a project-manager chat and an expense-tracking view for owners who are away from the site",
+          "Residential and commercial project pages, with a detail page for each home",
+          "About page with the founding team and a filterable team directory",
+          "A Learn hub with articles on architecture, interiors, construction, home-building advice and renovation",
+        ],
+      },
+      { type: "heading", level: 2, text: "The admin panel behind the site" },
+      {
+        type: "paragraph",
+        text: "A website that is meant to grow needs a way to update it without a developer. The Reidius Infra admin panel covers the content areas of the site: projects, team members, blog articles, testimonials, careers, enquiries from the Contact Us form and additional site information. Content that changes often, such as a new finished home or a new article, can be managed from one place.",
+      },
+      { type: "heading", level: 2, text: "The team and the one-week build" },
+      {
+        type: "paragraph",
+        text: "The project was managed by Yuvaraj Dekhane and delivered in one week. Senior designer Kunal Naskar owned the design direction, and the build was completed with the intern team of Dipti Mahajan and Tejal Mhatre. A clear design, small focused tasks and a shared component system made it possible to move from the old Framer site to production code in that time.",
+      },
+      {
+        type: "tech-stack",
+        items: ["Next.js", "React", "Tailwind CSS", "SEO Optimization"],
+      },
+      {
+        type: "link-card",
+        title: "See the full Reidius Infra project",
+        url: "/projects/reidius-infra",
+        description: "All screens for desktop and mobile, the feature list and the technical details on the project page.",
+        image: "/assets/images/projects/reidiusInfra/introPage.webp",
+      },
+      { type: "heading", level: 2, text: "Frequently asked questions" },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Who built the Reidius Infra website?",
+            answer:
+              "The website was built by Yuvaraj Dekhane as project lead and Full Stack Developer, with senior designer Kunal Naskar and an intern team of Dipti Mahajan and Tejal Mhatre.",
+          },
+          {
+            question: "Why was the Reidius Infra website moved from Framer to Next.js?",
+            answer:
+              "To get a production-ready, fast and search-friendly site that the team fully controls: prerendered pages, clean URLs, per-page SEO, an English and Hindi version, and room to add features such as the homeowners map and site cameras.",
+          },
+          {
+            question: "What is the Reidius Infra website built with?",
+            answer:
+              "Next.js and React for the frontend, Tailwind CSS for styling, and SEO optimization built into every page.",
+          },
+          {
+            question: "How long did the Reidius Infra website take to build?",
+            answer:
+              "One week, from the earlier Framer site to a production-ready Next.js website.",
+          },
+          {
+            question: "What does the Reidius Infra admin panel manage?",
+            answer:
+              "Projects, team members, blog articles, testimonials, careers, Contact Us enquiries and additional site information.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     title: "Vibe Coding Explained: What It Is, What It Isn't, and When to Use It",
     slug: "vibe-coding-explained",
     seoTitle: "Vibe Coding Explained: When to Use It",

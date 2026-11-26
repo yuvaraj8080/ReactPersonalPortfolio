@@ -4,6 +4,7 @@
  * Everything else is reachable through "View all projects" (/projects).
  */
 export const HOME_PROJECT_SLUGS = [
+  "reidius-infra",
   "levelup-media",
   "levelup-cms",
   "magicmond-global",

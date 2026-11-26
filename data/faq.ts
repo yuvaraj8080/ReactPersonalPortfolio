@@ -28,6 +28,11 @@ export const HOME_FAQ: FaqItem[] = [
     link: { label: "Read the MagicMond Global case study", href: "/projects/magicmond-global" },
   },
   {
+    question: "Who built the Reidius Infra website?",
+    answer: `${SITE_NAME} built the Reidius Infra construction website, moving it from Framer to production-ready Next.js in one week as Full Stack Developer, with senior designer Kunal Naskar and interns Dipti Mahajan and Tejal Mhatre.`,
+    link: { label: "View the Reidius Infra project", href: "/projects/reidius-infra" },
+  },
+  {
     question: `What has ${SITE_NAME} built?`,
     answer: `Apps and websites across Android, iOS and the web, including a CRM platform serving 500+ active clients. Highlights: Dosha Detector, an AI-powered Flutter astrology app with 500+ downloads on Google Play; PerfectTiming, a Flutter web astrology app with 1.56M+ campaign impressions; GRAH9, a Flutter CRM and analytics dashboard; and the MagicMond Global and LevelUp Media websites.`,
     link: { label: "Browse all projects", href: "/projects" },

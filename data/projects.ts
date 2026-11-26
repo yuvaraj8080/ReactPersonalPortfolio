@@ -2,6 +2,82 @@ import type { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    title: "Reidius Infra",
+    slug: "reidius-infra",
+    seoTitle: "Reidius Infra Website — Framer to Next.js",
+    description: "Reidius Infra's construction website, moved from Framer to fast, SEO-ready Next.js — homeowners map, live site cameras, projects and a learning hub.",
+    detailedDescription: {
+      overview: "Reidius Infra is an Indian architecture-based construction company, working since 2017 and operating mainly in Jaipur, with architectural design, turnkey construction, interiors and modular kitchens under one roof. This website explains the whole home-building journey in plain terms: a hero built around a free consultation, a map showing that 32 of the latest 50 homeowners hired the company while living outside Jaipur, a side-by-side comparison against a typical contractor, a 10-stage journey from open land to handover, and live site cameras with expense tracking for owners who are away from the site. It also carries residential and commercial project pages, an About page with the founding team and a team directory, and a Learn hub of articles. The earlier website was on Framer; this build moves it to a production-ready Next.js site that loads fast, is easy for search engines to read and is ready to grow. It was built in one week with interns Dipti Mahajan and Tejal Mhatre, alongside senior designer Kunal Naskar, and works in English and Hindi. A separate admin panel manages the content behind the site.",
+      features: [
+        "🏠 Home with a free-consultation hero, a project-progress card, a homeowners map (\"32 of our latest 50 homeowners hired us while living outside Jaipur\") and homeowner stories",
+        "🧾 \"No hidden margins. No hidden compromises\" — a side-by-side table of materials, labour, bills, extra work, timeline and responsibility against a typical contractor",
+        "🧭 A 10-stage home journey from open land to handover, with the steps, documents and support included at each stage",
+        "📹 Live site cameras (CAM 1–3), a project-manager chat and an expense-tracking app view for owners who are away from the site, plus 2+ years of free maintenance",
+        "🏗️ Residential and commercial project pages with a detail page per home — location, design style, materials and frontage — and a Completed / Under construction view",
+        "👥 About page with the company story, working-since-2017 milestones, the founding team and a filterable team directory (Architects, Civil, Construction, Management)",
+        "📚 Learn hub with articles on architecture, interiors, construction, home-building advice and renovation, with category filters, search and pagination",
+        "🌐 English and Hindi versions, a Book Appointment call-to-action, WhatsApp chat and an FAQ section"
+      ],
+      technicalDetails: [
+        "🔁 Migration: the earlier Framer website was rebuilt as production-ready Next.js code, keeping the brand and content while gaining speed, SEO control and room to grow",
+        "⚛️ Frontend: Next.js with React, prerendered so pages load fast and stay crawlable",
+        "💅 Styling: Tailwind CSS with a reusable design system, responsive from phone to desktop",
+        "🗺️ Interactive map built on OpenStreetMap data (served through OpenFreeMap) with a homeowner pin",
+        "🔎 SEO: unique titles and descriptions per page, clean URLs for projects and articles, and a clear heading structure",
+        "🌐 Bilingual routing with a language switcher for English and Hindi"
+      ],
+      impact: "Gives Reidius Infra a fast, search-friendly website in place of the earlier Framer site, where a homeowner can see how construction runs, compare it with a typical contractor, browse finished homes and book a call, even from another city."
+    },
+    tech: "Next.js, React, Tailwind CSS, SEO Optimization",
+    src: "reidiusInfra/introPage.webp",
+    images: [
+      "reidiusInfra/introPage.webp",
+      "reidiusInfra/firstScreen.webp",
+      "reidiusInfra/secondScreen.webp",
+      "reidiusInfra/thirdScreen.webp",
+      "reidiusInfra/fourthScreen.webp",
+      "reidiusInfra/fifthScreen.webp",
+      "reidiusInfra/sixthScreen.webp",
+      "reidiusInfra/seventhScreen.webp",
+      "reidiusInfra/eighthScreen.webp",
+      "reidiusInfra/ninthScreen.webp",
+      "reidiusInfra/tenthScreen.webp",
+      "reidiusInfra/eleventhScreen.webp",
+      "reidiusInfra/twelfthScreen.webp"
+    ],
+    previewSrc: "reidiusInfra/introPage.webp",
+    previewFit: "contain",
+    githubUrl: "",
+    detailsUrl: "/projects/reidius-infra",
+    role: "Full Stack Developer",
+    timeline: "1 week",
+    status: "Completed",
+    client: { name: "Reidius Infra", url: "https://www.reidiusinfra.in" },
+    liveUrls: [
+      {
+        title: "Reidius Infra Website",
+        url: "https://www.reidiusinfra.in"
+      }
+    ],
+    achievements: [
+      {
+        title: "Framer to Next.js in One Week",
+        icon: "⚡",
+        description: "Home, About, Projects and Learn pages moved from Framer to production-ready Next.js in one week, in English and Hindi"
+      },
+      {
+        title: "Home Building, Made Visible",
+        icon: "🏠",
+        description: "A homeowners map, cost comparison, 10-stage journey and live site cameras show how construction runs, even from another city"
+      },
+      {
+        title: "Built With the Team",
+        icon: "🤝",
+        description: "Delivered with interns Dipti Mahajan and Tejal Mhatre, alongside senior designer Kunal Naskar"
+      }
+    ]
+  },
+  {
     title: "LevelUp Media",
     slug: "levelup-media",
     seoTitle: "LevelUp Media — Sports Marketing Website",
@@ -47,7 +123,7 @@ export const projects: Project[] = [
     liveUrls: [
       {
         title: "LevelUp Media Website",
-        url: "https://testing.levelupmedia.ai/"
+        url: "https://levelupmedia.ai/"
       }
     ],
     achievements: [
@@ -107,6 +183,7 @@ export const projects: Project[] = [
     previewFit: "contain",
     githubUrl: "",
     detailsUrl: "/projects/gemostone",
+    client: { name: "AstroVedansh", url: "https://astrovedansh.com/" },
     role: "Full Stack Developer",
     status: "Completed",
     liveUrls: [
@@ -296,6 +373,7 @@ export const projects: Project[] = [
     previewFit: "contain",
     githubUrl: "",
     detailsUrl: "/projects/gemostone-admin",
+    client: { name: "AstroVedansh", url: "https://astrovedansh.com/" },
     role: "Full Stack Developer",
     status: "Completed",
     achievements: [
