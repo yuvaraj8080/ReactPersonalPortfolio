@@ -78,6 +78,78 @@ export const projects: Project[] = [
     ]
   },
   {
+    title: "Reidius Infra Admin Panel",
+    slug: "reidius-infra-admin",
+    seoTitle: "Reidius Infra Admin Panel — React CMS",
+    description: "Custom admin panel for the Reidius Infra website — manage projects and page layouts, team, blog, careers, testimonials and customer enquiries in one dashboard.",
+    detailedDescription: {
+      overview: "Reidius Infra Admin is the control room behind the Reidius Infra website — the Jaipur-based architecture and construction company's public site. It lets the Reidius team run the whole website without a developer: a dashboard shows new leads, how many are still waiting for a call and how many job applications are pending; the Projects section manages residential and commercial projects, arranges each category's page with a drag-and-drop page preview and edits every project through a three-step form of basics, story blocks and SEO; and Team, Blog, Careers, Testimonials, Contact Us and Additional Info keep the rest of the site current. Every change is made once in the panel and shows up on the live website, and the panel works on both desktop and mobile. It was built in one week with interns Dipti Mahajan and Tejal Mhatre, alongside senior designer Kunal Naskar, with Yuvaraj Dekhane managing the build. All emails, phone numbers and names in the screenshots are blurred.",
+      features: [
+        "📊 Dashboard — new leads, awaiting-call count, contact rate and applications with Today / 7 / 30 / 90-day ranges, a compare-with-previous-period switch, \"needs attention\" alerts and leads-per-day charts",
+        "🏗️ Projects — Residential and Commercial categories, 16 residential projects with an Active toggle, a public link and edit / delete, plus Add project and Edit category",
+        "🧩 Page preview — drag project tiles to swap the hero and rearrange the grid layouts of a category's page; changes reach the website after saving",
+        "📝 Project editor — a three-step form (Project, Details, SEO) with up to 30 text and image story blocks per page, reordered with arrows",
+        "👥 Team — add a member with photo, name, role title, tag and category, reorder the team, search it and switch members Active or off; 25 members across Founders and Team",
+        "📚 Blog — 30 posts with category and status filters, an Editor's-pick star, read time and a last-updated-by trail, from Add blog post",
+        "💼 Careers — candidate applications with role, experience, qualification and status, plus Job Openings published with experience level, work mode and location",
+        "💬 Testimonials — 19 client video stories for the Home and Careers pages, ordered and toggled on or off",
+        "📞 Contact Us — customer enquiries from the website form with source, contacted status and search (contact details are blurred in the screenshots)",
+        "ℹ️ Additional Info — the email, WhatsApp number, maintenance number, office address and service cards shown across the website"
+      ],
+      technicalDetails: [
+        "⚛️ Frontend: React single-page admin app with client-side routing, served as static assets",
+        "🗄️ Backend: Supabase client powering the panel's data",
+        "☁️ Hosting: deployed on Vercel at a separate admin subdomain, kept out of search results with noindex headers",
+        "🔐 Private by design: sign-in required, and sensitive contact data stays inside the panel",
+        "📱 Responsive layout: a sidebar dashboard on desktop and a slide-out menu with card lists on mobile",
+        "🌐 Companion to the Next.js website — content edited here is what visitors see on reidiusinfra.in"
+      ],
+      impact: "Gives the Reidius Infra team full control of the public website — projects, page layouts, team, articles, job openings, client stories and contact details are managed from one dashboard without a developer, and every customer enquiry and job application lands in one place."
+    },
+    tech: "React, Supabase, Vercel",
+    src: "reidiusAdmin/introPage.webp",
+    images: [
+      "reidiusAdmin/introPage.webp",
+      "reidiusAdmin/firstScreen.webp",
+      "reidiusAdmin/secondScreen.webp",
+      "reidiusAdmin/thirdScreen.webp",
+      "reidiusAdmin/fourthScreen.webp",
+      "reidiusAdmin/fifthScreen.webp",
+      "reidiusAdmin/sixthScreen.webp",
+      "reidiusAdmin/seventhScreen.webp",
+      "reidiusAdmin/eighthScreen.webp",
+      "reidiusAdmin/ninthScreen.webp",
+      "reidiusAdmin/tenthScreen.webp",
+      "reidiusAdmin/eleventhScreen.webp",
+      "reidiusAdmin/twelfthScreen.webp"
+    ],
+    previewSrc: "reidiusAdmin/introPage.webp",
+    previewFit: "contain",
+    githubUrl: "",
+    detailsUrl: "/projects/reidius-infra-admin",
+    role: "Full Stack Developer",
+    timeline: "1 week",
+    status: "Completed",
+    client: { name: "Reidius Infra", url: "https://www.reidiusinfra.in" },
+    achievements: [
+      {
+        title: "Built in One Week",
+        icon: "⚡",
+        description: "A full admin panel for projects, team, blog, careers, testimonials, enquiries and site info, delivered in one week"
+      },
+      {
+        title: "Admin to Live Website",
+        icon: "🔁",
+        description: "Edit once in the panel and the change shows on the live Reidius Infra website, on desktop and on mobile"
+      },
+      {
+        title: "Built With the Team",
+        icon: "🤝",
+        description: "Delivered with interns Dipti Mahajan and Tejal Mhatre, alongside senior designer Kunal Naskar"
+      }
+    ]
+  },
+  {
     title: "LevelUp Media",
     slug: "levelup-media",
     seoTitle: "LevelUp Media — Sports Marketing Website",

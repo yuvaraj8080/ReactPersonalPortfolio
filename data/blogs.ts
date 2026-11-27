@@ -18,7 +18,7 @@ export const blogs: Blog[] = [
       "Stack: **Next.js, React and Tailwind CSS**, with SEO built into the pages from the start.",
       "A matching **admin panel** covers the content areas of the site, so the team can keep projects, articles, testimonials and enquiries up to date.",
     ],
-    relatedProjectSlugs: ["reidius-infra"],
+    relatedProjectSlugs: ["reidius-infra", "reidius-infra-admin"],
     content: [
       {
         type: "paragraph",
