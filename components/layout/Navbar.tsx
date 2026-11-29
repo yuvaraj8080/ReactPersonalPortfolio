@@ -7,6 +7,7 @@ import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { layout } from "@/lib/constants/styles";
 import { HIRE_LINK, NAV_LINKS } from "@/lib/constants/nav";
+import { RESUME_DOWNLOAD_NAME, RESUME_URL } from "@/lib/constants/site";
 import { useThemeStore } from "@/store/useThemeStore";
 import { MobileMenu } from "@/components/layout/MobileMenu";
 import { AppImage } from "@/lib/common/AppImage";
@@ -198,9 +199,9 @@ export function Navbar() {
 
             {/* Desktop: full "Download CV" pill */}
             <m.a
-              href="/assets/pdf/YuvarajDekhane_09_Aug.pdf"
+              href={RESUME_URL}
               className="z-[3] hidden md:inline-block"
-              download="Yuvaraj_Dekhane_Resume.pdf"
+              download={RESUME_DOWNLOAD_NAME}
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.98 }}
               transition={{ type: "spring", stiffness: 400, damping: 17 }}
@@ -219,9 +220,9 @@ export function Navbar() {
 
             {/* Mobile: compact icon-only "Download CV" */}
             <m.a
-              href="/assets/pdf/YuvarajDekhane_09_Aug.pdf"
+              href={RESUME_URL}
               className={cn(iconButtonClasses, "md:hidden")}
-              download="Yuvaraj_Dekhane_Resume.pdf"
+              download={RESUME_DOWNLOAD_NAME}
               aria-label="Download CV"
               whileHover={{ scale: 1.08 }}
               whileTap={{ scale: 0.92 }}

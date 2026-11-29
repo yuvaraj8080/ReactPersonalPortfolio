@@ -4,6 +4,7 @@ import Link from "next/link";
 import { AnimatePresence } from "framer-motion";
 import * as m from "framer-motion/m";
 import { cn } from "@/lib/utils";
+import { RESUME_DOWNLOAD_NAME, RESUME_URL } from "@/lib/constants/site";
 
 interface MobileMenuLink {
   name: string;
@@ -62,8 +63,8 @@ export function MobileMenu({ isOpen, links, pageLinks = [], onNavigate, onClose 
 
             <div className="mt-3 border-t border-border-color pt-4">
               <a
-                href="/assets/pdf/YuvarajDekhane_09_Aug.pdf"
-                download="Yuvaraj_Dekhane_Resume.pdf"
+                href={RESUME_URL}
+                download={RESUME_DOWNLOAD_NAME}
                 className={cn(
                   "flex h-10 w-full cursor-pointer items-center justify-center gap-2 rounded-lg",
                   "bg-bg-primary border border-border-color text-text-primary",

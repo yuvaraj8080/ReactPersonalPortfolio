@@ -39,3 +39,7 @@ export const WHATSAPP_DISPLAY = "+91 80807 37803";
 /** Click-to-chat link with the first message pre-filled. */
 export const whatsappUrl = (message: string) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+/** Resume PDF in /public. /assets is cached for 30 days (vercel.json), so give every new version a NEW filename. */
+export const RESUME_URL = "/assets/pdf/YuvarajDekhane_Dec_2026.pdf";
+export const RESUME_DOWNLOAD_NAME = "Yuvaraj_Dekhane_Resume.pdf";

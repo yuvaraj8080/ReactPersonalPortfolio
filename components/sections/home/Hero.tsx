@@ -5,6 +5,7 @@ import { cn } from "@/lib/utils";
 import { AppImage } from "@/lib/common/AppImage";
 import { Container } from "@/lib/common/Container";
 import { HERO_TECH_STACK, HERO_TITLE } from "@/data/hero";
+import { RESUME_DOWNLOAD_NAME, RESUME_URL } from "@/lib/constants/site";
 
 const ctaBaseClasses = cn(
   "relative z-[1] flex cursor-pointer items-center gap-2 overflow-hidden rounded-lg px-6 py-3.5",
@@ -209,8 +210,8 @@ export function Hero() {
             )}
           >
             <m.a
-              href="/assets/pdf/YuvarajDekhane_09_Aug.pdf"
-              download="Yuvaraj_Dekhane_Resume.pdf"
+              href={RESUME_URL}
+              download={RESUME_DOWNLOAD_NAME}
               className={cn(
                 ctaBaseClasses,
                 "bg-bg-primary border border-border-color text-text-primary",

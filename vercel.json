@@ -16,5 +16,8 @@
         { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" }
       ]
     }
+  ],
+  "redirects": [
+    { "source": "/assets/pdf/YuvarajDekhane_09_Aug.pdf", "destination": "/assets/pdf/YuvarajDekhane_Dec_2026.pdf", "permanent": false }
   ]
 }
