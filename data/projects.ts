@@ -352,7 +352,7 @@ export const projects: Project[] = [
     seoTitle: "GRAH9 — Flutter CRM & Analytics Dashboard",
     description: "Flutter CRM & analytics dashboard — sales, ads and website traffic across AstroVedansh's product suite.",
     detailedDescription: {
-      overview: "GRAH9 is the centralized CRM, admin and analytics platform behind AstroVedansh's product suite — Perfect Timing, Perfect Career, Perfect Name, AstroTry and Consultancy all run through one control room. The Today view gives the team a live pulse of the business: revenue, paid orders, checkout conversion and average order compared with the same hours yesterday, plus a daily plan that suggests when to push the ad budget. Sales analytics, website traffic (Google Analytics) and Meta ads sit beside order, delivery and consultation management, with Yesterday, Last 7 days, Last 30 days and custom date ranges across the dashboard. It is a responsive Flutter web app that works on desktop, tablet and phone, and it currently manages 2000+ users.",
+      overview: "GRAH9 is the centralized CRM, admin and analytics platform behind AstroVedansh's product suite — Perfect Timing, Perfect Career, Perfect Name, AstroTry and Consultancy all run through one control room. The Today view gives the team a live pulse of the business: revenue, paid orders, checkout conversion and average order compared with the same hours yesterday, plus a daily plan that suggests when to push the ad budget. Sales analytics, website traffic (Google Analytics) and Meta ads sit beside order, delivery and consultation management, with Yesterday, Last 7 days, Last 30 days and custom date ranges across the dashboard. It is a responsive Flutter web app that works on desktop, tablet and phone, and it currently manages 5,000+ users.",
       features: [
         "📅 Today view — revenue, paid orders, checkout conversion and average order against the same hours yesterday, with a daily plan for the ad budget and a Needs-attention queue",
         "📊 Sales analytics by product (Perfect Timing, Perfect Career, Perfect Name, AstroTry, Consultancy) with Yesterday, Last 7 days, Last 30 days and custom ranges, plus checkout outcomes and revenue by product",
@@ -369,7 +369,7 @@ export const projects: Project[] = [
         "💳 Integrations: Razorpay for payments, Google Analytics for web and app traffic, Meta Ads for campaign analytics, WhatsApp for automated communication",
         "⏱️ Date ranges: Today, Yesterday, Last 7 days, Last 30 days, This month, This year and Custom, shared across the analytics, traffic and ads pages"
       ],
-      impact: "GRAH9 currently manages 2000+ users and handles complete backend operations for AstroVedansh's product suite. It improved strategic decision-making with live analytics, increased efficiency through automation-driven workflows, and was built as a scalable system ready for long-term growth."
+      impact: "GRAH9 currently manages 5,000+ users and handles complete backend operations for AstroVedansh's product suite. It improved strategic decision-making with live analytics, increased efficiency through automation-driven workflows, and was built as a scalable system ready for long-term growth."
     },
     tech: "Flutter, Firebase, GetX, Razorpay, Google Analytics, Meta",
     src: "grah9/introPage.webp",
@@ -391,9 +391,9 @@ export const projects: Project[] = [
     client: { name: "AstroVedansh", url: "https://astrovedansh.com/" },
     achievements: [
       {
-        title: "2000+ Users Managed",
+        title: "5,000+ Users Managed",
         icon: "👥",
-        description: "Complete CRM handling backend operations for 2000+ users across the AstroVedansh product suite"
+        description: "Complete CRM handling backend operations for 5,000+ users across the AstroVedansh product suite"
       },
       {
         title: "Multi-Product Platform",
@@ -546,7 +546,7 @@ export const projects: Project[] = [
         "🧠 State Management: GetX for lightweight, reactive state management",
         "🤖 Astrology Engine: Automated Vedic astrology calculations to detect doshas and generate a Janam Kundali from birth data"
       ],
-      impact: "Published on the Google Play Store under Astro Vedansh Innovations, Dosha Detector has reached 500+ downloads with a 4.3★ rating. Users highlight the app for identifying the real reason behind personal and professional setbacks and offering both remedies and live astrologer consultations to act on them."
+      impact: "Published on the Google Play Store under Astro Vedansh Innovations, Dosha Detector has reached 500+ downloads with a 4.0★ rating. Users highlight the app for identifying the real reason behind personal and professional setbacks and offering both remedies and live astrologer consultations to act on them."
     },
     tech: "Flutter, Firebase, GetX",
     src: "doshaDetector/introPageGenerated.webp",
@@ -573,7 +573,7 @@ export const projects: Project[] = [
       {
         title: "500+ Downloads",
         icon: "📲",
-        description: "Published on the Google Play Store with a 4.3★ rating across early reviews"
+        description: "Published on the Google Play Store with a 4.0★ rating across early reviews"
       },
       {
         title: "AI-Powered Astrology",
@@ -657,7 +657,7 @@ export const projects: Project[] = [
         "🔌 Integrations: REST APIs and real-time processing for report generation and delivery",
         "⚙️ Full ownership: development, deployment, analytics integration, and admin panel"
       ],
-      impact: "PerfectTiming launched with 1.56M+ campaign impressions and 1,000+ conversions in its initial launch cycle, delivering 18,000+ personalized reports in its first month alone. Built under the guidance of Rajat Vallabh, with Prem Patel leading automation workflows, and supported by the full AstroVedansh team of astrologers, designers, and analysts."
+      impact: "PerfectTiming launched with 1.56M+ campaign impressions and 1,000+ conversions in its initial launch cycle, delivering 3,000+ personalized reports. Built under the guidance of Rajat Vallabh, with Prem Patel leading automation workflows, and supported by the full AstroVedansh team of astrologers, designers, and analysts."
     },
     tech: "Flutter, Firebase, GetX, Cloud Functions, Razorpay, OpenAI, Interakt",
     src: "perfectTiming/introPage.webp",
@@ -690,7 +690,7 @@ export const projects: Project[] = [
       {
         title: "1,000+ Conversions",
         icon: "🎯",
-        description: "Converted 1,000+ users in the initial launch cycle, with 18,000+ personalized reports delivered in the first month"
+        description: "Converted 1,000+ users in the initial launch cycle, with 3,000+ personalized reports delivered"
       }
     ]
   },

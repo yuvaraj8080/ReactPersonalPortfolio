@@ -562,9 +562,9 @@ export const blogs: Blog[] = [
     title: "Flutter Case Studies: Dosha Detector, GRAH9 & E-Commerce App",
     slug: "flutter-case-studies",
     seoTitle: "Flutter Case Studies: Dosha Detector",
-    seoDescription: "Three Flutter apps in production: Dosha Detector, the GRAH9 CRM managing 2000+ users, and a full e-commerce app with admin panel, on Flutter, GetX and Firebase.",
+    seoDescription: "Three Flutter apps in production: Dosha Detector, the GRAH9 CRM managing 5,000+ users, and a full e-commerce app with admin panel, on Flutter, GetX and Firebase.",
     excerpt:
-      "Three Flutter apps in production — Dosha Detector's AI-powered astrology insights, GRAH9's CRM managing 2000+ users, and a full e-commerce app + admin panel — all built on Flutter, GetX, and Firebase.",
+      "Three Flutter apps in production — Dosha Detector's AI-powered astrology insights, GRAH9's CRM managing 5,000+ users, and a full e-commerce app + admin panel — all built on Flutter, GetX, and Firebase.",
     category: "Case Study",
     date: "2026-08-04",
     updated: "2026-10-28",
@@ -582,7 +582,7 @@ export const blogs: Blog[] = [
     relatedProjectSlugs: ["dosha-detector", "grah9", "ecommerce-app"],
     keyTakeaways: [
       "**Dosha Detector** — a Flutter astrology app with **500+ downloads** on the Play Store, detecting 10+ types of doshas from a birth chart with personalized remedies.",
-      "**GRAH9** — an internal Flutter admin panel/CRM managing **2000+ users** across AstroVedansh's product suite, with WhatsApp automation via Interakt.",
+      "**GRAH9** — an internal Flutter admin panel/CRM managing **5,000+ users** across AstroVedansh's product suite, with WhatsApp automation via Interakt.",
       "A full **e-commerce app + admin panel** — Razorpay payments, two-step authentication, variable products, and real-time order management.",
       "Same core stack across all three: **Flutter, GetX, Firebase**, and **Dart** throughout, MVVM-style architecture.",
     ],
@@ -627,7 +627,7 @@ export const blogs: Blog[] = [
       {
         type: "list",
         items: [
-          "Manages **2000+ users** across every connected AstroVedansh product from a single dashboard",
+          "Manages **5,000+ users** across every connected AstroVedansh product from a single dashboard",
           "**Interakt WhatsApp template automation** for order updates and customer communication",
           "Real-time revenue, tax, and campaign analytics — Razorpay financials plus ad-performance tracking",
           "Order and consultation management, coupon configuration, and content/banner management across products",
@@ -668,7 +668,7 @@ export const blogs: Blog[] = [
           {
             question: "What does GRAH9 do?",
             answer:
-              "GRAH9 is the internal Flutter admin panel and CRM that manages 2000+ users across AstroVedansh's products from one dashboard, with Interakt WhatsApp template automation, revenue and campaign analytics, and order, consultation, and coupon management.",
+              "GRAH9 is the internal Flutter admin panel and CRM that manages 5,000+ users across AstroVedansh's products from one dashboard, with Interakt WhatsApp template automation, revenue and campaign analytics, and order, consultation, and coupon management.",
           },
           {
             question: "What features does the Flutter e-commerce app have?",

@@ -48,7 +48,7 @@ export const HOME_FAQ: FaqItem[] = [
   },
   {
     question: "What is Dosha Detector?",
-    answer: `Dosha Detector is an AI-powered Vedic astrology app built with Flutter and Firebase — dosha detection, birth chart analysis and personalized remedies. ${SITE_NAME} built it as a Flutter Developer; it is published on Google Play under Astro Vedansh Innovations, with 500+ downloads and a 4.3★ rating.`,
+    answer: `Dosha Detector is an AI-powered Vedic astrology app built with Flutter and Firebase — dosha detection, birth chart analysis and personalized remedies. ${SITE_NAME} built it as a Flutter Developer; it is published on Google Play under Astro Vedansh Innovations, with 500+ downloads and a 4.0★ rating.`,
     link: { label: "View the Dosha Detector project", href: "/projects/dosha-detector" },
   },
   {
